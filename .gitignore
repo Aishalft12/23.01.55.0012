@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.*
+
+# Dependencies
+vendor/
+
+# Storage
+storage/logs/
+storage/uploads/
+public/storage/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
